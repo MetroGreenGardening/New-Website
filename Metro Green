@@ -1,0 +1,363 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metro Green Gardening Corp | NYC Landscaping</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+line-height:1.6;
+color:#333;
+}
+
+header{
+background:#145214;
+color:white;
+padding:15px 5%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+height:70px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+}
+
+.hero{
+background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+url('hero-landscape.jpg');
+background-size:cover;
+background-position:center;
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:3.5rem;
+margin-bottom:15px;
+}
+
+.hero-content p{
+font-size:1.2rem;
+margin-bottom:25px;
+}
+
+.btn{
+background:#28a745;
+color:white;
+padding:15px 30px;
+text-decoration:none;
+border-radius:6px;
+font-weight:bold;
+}
+
+section{
+padding:70px 8%;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+color:#145214;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#f7f7f7;
+padding:25px;
+border-radius:10px;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.review{
+background:#f7f7f7;
+padding:20px;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+.quote-form{
+max-width:700px;
+margin:auto;
+}
+
+input, textarea, select{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+width:100%;
+padding:15px;
+background:#145214;
+color:white;
+border:none;
+font-size:16px;
+cursor:pointer;
+}
+
+.contact{
+background:#145214;
+color:white;
+text-align:center;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.phone-bar{
+background:#0c3b0c;
+color:white;
+text-align:center;
+padding:10px;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="phone-bar">
+📞 845-671-1420 | 📞 917-774-4249 | ✉️ metrogreengardening@gmail.com
+</div>
+
+<header>
+<img src="metro-logo.png" alt="Metro Green Gardening" class="logo">
+
+<nav>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#reviews">Reviews</a>
+<a href="#quote">Free Quote</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Metro Green Gardening Corp</h1>
+
+<p>
+Growing Beauty. Enhancing Life.
+Serving All of New York City.
+</p>
+
+<p>
+Landscaping • Fencing • Irrigation • Turf • Paving • Maintenance
+</p>
+
+<a href="#quote" class="btn">
+🌿 Request A Free Quote
+</a>
+</div>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card">🌳 Landscaping & Garden Design</div>
+
+<div class="card">🌱 New Planting Installation</div>
+
+<div class="card">🌿 Planting & Transplanting</div>
+
+<div class="card">💧 Irrigation Systems & Contracts</div>
+
+<div class="card">🏡 Property Maintenance</div>
+
+<div class="card">🪵 Exterior Wood Work</div>
+
+<div class="card">🚧 Fencing Installation & Repair</div>
+
+<div class="card">🟩 Artificial Turf Installation</div>
+
+<div class="card">🌾 Sod Installation</div>
+
+<div class="card">🪨 Driveway & Walkway Paving</div>
+
+<div class="card">✨ Exterior Lighting</div>
+
+<div class="card">🎄 Holiday Decorations</div>
+
+</div>
+</section>
+
+<section id="gallery">
+<h2>Recent Projects</h2>
+
+<div class="gallery">
+
+<img src="project1.jpg" alt="Landscaping Project">
+
+<img src="project2.jpg" alt="Fencing Project">
+
+<img src="project3.jpg" alt="Artificial Turf">
+
+<img src="project4.jpg" alt="Paving Project">
+
+<img src="project5.jpg" alt="Lighting Project">
+
+<img src="project6.jpg" alt="Garden Design">
+
+</div>
+</section>
+
+<section id="reviews">
+<h2>Google Reviews ⭐ 4.8/5</h2>
+
+<div class="review">
+<h3>★★★★★ Briana Brown</h3>
+<p>
+I absolutely recommend Metro Green Gardening Corp.
+for any outdoor landscaping project and will
+certainly be using their services again.
+</p>
+</div>
+
+<div class="review">
+<h3>★★★★★ James Wells</h3>
+<p>
+Alex and his team did the front of my building
+and rooftop on short notice. Beautiful work and
+excellent preparation.
+</p>
+</div>
+
+<div class="review">
+<h3>★★★★★ Sybile BONNIER</h3>
+<p>
+Alex transformed our tree area beautifully using
+perennials and evergreens. Quick, efficient and
+extremely responsive.
+</p>
+</div>
+
+<div class="review">
+<h3>★★★★★ Dean Ginsberg</h3>
+<p>
+Outstanding work, fair pricing and excellent
+communication. Could not recommend them more.
+</p>
+</div>
+
+</section>
+
+<section id="quote">
+<h2>Request A Free Quote</h2>
+
+<form class="quote-form"
+action="mailto:metrogreengardening@gmail.com"
+method="post"
+enctype="text/plain">
+
+<input type="text"
+placeholder="Full Name"
+required>
+
+<input type="tel"
+placeholder="Phone Number"
+required>
+
+<input type="email"
+placeholder="Email Address"
+required>
+
+<select>
+<option>Select Service</option>
+<option>Landscaping</option>
+<option>Fencing</option>
+<option>Irrigation</option>
+<option>Artificial Turf</option>
+<option>Paving</option>
+<option>Lighting</option>
+<option>Maintenance</option>
+<option>Other</option>
+</select>
+
+<textarea rows="6"
+placeholder="Tell us about your project"></textarea>
+
+<button type="submit">
+Submit Quote Request
+</button>
+
+</form>
+
+</section>
+
+<section class="contact">
+
+<h2>Contact Metro Green Gardening Corp</h2>
+
+<p>📞 845-671-1420</p>
+
+<p>📞 917-774-4249</p>
+
+<p>✉️ metrogreengardening@gmail.com</p>
+
+<p>
+Serving Manhattan, Bronx, Brooklyn,
+Queens & Staten Island
+</p>
+
+</section>
+
+<footer>
+© 2026 Metro Green Gardening Corp
+<br>
+Growing Beauty. Enhancing Life.
+</footer>
+
+</body>
+</html>
+``
